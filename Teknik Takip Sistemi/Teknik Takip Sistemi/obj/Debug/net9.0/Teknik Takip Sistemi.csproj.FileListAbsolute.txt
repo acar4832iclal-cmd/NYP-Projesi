@@ -1,0 +1,14 @@
+C:\Users\acari\OneDrive\Masaüstü\Ders Notları\Algoritma Projeleri\Teknik Takip Sistemi\Teknik Takip Sistemi\bin\Debug\net9.0\Teknik Takip Sistemi.exe
+C:\Users\acari\OneDrive\Masaüstü\Ders Notları\Algoritma Projeleri\Teknik Takip Sistemi\Teknik Takip Sistemi\bin\Debug\net9.0\Teknik Takip Sistemi.deps.json
+C:\Users\acari\OneDrive\Masaüstü\Ders Notları\Algoritma Projeleri\Teknik Takip Sistemi\Teknik Takip Sistemi\bin\Debug\net9.0\Teknik Takip Sistemi.runtimeconfig.json
+C:\Users\acari\OneDrive\Masaüstü\Ders Notları\Algoritma Projeleri\Teknik Takip Sistemi\Teknik Takip Sistemi\bin\Debug\net9.0\Teknik Takip Sistemi.dll
+C:\Users\acari\OneDrive\Masaüstü\Ders Notları\Algoritma Projeleri\Teknik Takip Sistemi\Teknik Takip Sistemi\bin\Debug\net9.0\Teknik Takip Sistemi.pdb
+C:\Users\acari\OneDrive\Masaüstü\Ders Notları\Algoritma Projeleri\Teknik Takip Sistemi\Teknik Takip Sistemi\obj\Debug\net9.0\Teknik Takip Sistemi.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\acari\OneDrive\Masaüstü\Ders Notları\Algoritma Projeleri\Teknik Takip Sistemi\Teknik Takip Sistemi\obj\Debug\net9.0\Teknik Takip Sistemi.AssemblyInfoInputs.cache
+C:\Users\acari\OneDrive\Masaüstü\Ders Notları\Algoritma Projeleri\Teknik Takip Sistemi\Teknik Takip Sistemi\obj\Debug\net9.0\Teknik Takip Sistemi.AssemblyInfo.cs
+C:\Users\acari\OneDrive\Masaüstü\Ders Notları\Algoritma Projeleri\Teknik Takip Sistemi\Teknik Takip Sistemi\obj\Debug\net9.0\Teknik Takip Sistemi.csproj.CoreCompileInputs.cache
+C:\Users\acari\OneDrive\Masaüstü\Ders Notları\Algoritma Projeleri\Teknik Takip Sistemi\Teknik Takip Sistemi\obj\Debug\net9.0\Teknik Takip Sistemi.dll
+C:\Users\acari\OneDrive\Masaüstü\Ders Notları\Algoritma Projeleri\Teknik Takip Sistemi\Teknik Takip Sistemi\obj\Debug\net9.0\refint\Teknik Takip Sistemi.dll
+C:\Users\acari\OneDrive\Masaüstü\Ders Notları\Algoritma Projeleri\Teknik Takip Sistemi\Teknik Takip Sistemi\obj\Debug\net9.0\Teknik Takip Sistemi.pdb
+C:\Users\acari\OneDrive\Masaüstü\Ders Notları\Algoritma Projeleri\Teknik Takip Sistemi\Teknik Takip Sistemi\obj\Debug\net9.0\Teknik Takip Sistemi.genruntimeconfig.cache
+C:\Users\acari\OneDrive\Masaüstü\Ders Notları\Algoritma Projeleri\Teknik Takip Sistemi\Teknik Takip Sistemi\obj\Debug\net9.0\ref\Teknik Takip Sistemi.dll
