@@ -1,0 +1,227 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Sayfa-1" id="NEXw_NdOp3Y-EAhe4pv1">
+    <mxGraphModel dx="2493" dy="1376" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <UserObject label="" mermaidData="{&#xa;  &quot;data&quot;: &quot;classDiagram\n    class TalepYonetici {\n        +List~Talep~ Talepler\n        +List~Personel~ Personeller\n        -int sonTalepNo\n        +TalepOlustur(bildirenKisi, kategori, aciklama) void\n        +TalepBul(talepNo) Talep\n        +PersonelBul(personelNo) Personel\n        +PersonelAta(talepNo, personelNo) bool\n        +CozumKaydet(talepNo, aciklama) bool\n        +TalepKapat(talepNo) bool\n        +TalepPasifeAl(talepNo) bool\n        +TalepleriListele() void\n        +PersonelleriListele() void\n    }\n\n    class Talep {\n        +int TalepNo\n        +string BildirenKisi\n        +string Kategori\n        +string Aciklama\n        +string Durum\n        +Personel AtananPersonel\n        +List~CozumKaydi~ CozumKayitlari\n        +PersonelAta(personel) bool\n        +CozumEkle(cozum) bool\n        +TalebiKapat() bool\n        +PasifeAl() void\n        +Yazdir() void\n    }\n\n    class Personel {\n        +int PersonelNo\n        +string AdSoyad\n        +string Uzmanlik\n        +Yazdir() void\n    }\n\n    class CozumKaydi {\n        +string Aciklama\n        +Personel CozumuYapanPersonel\n        +Yazdir() void\n    }\n\n    TalepYonetici \&quot;1\&quot; --&gt; \&quot;0..*\&quot; Talep : talepleri yönetir\n    TalepYonetici \&quot;1\&quot; --&gt; \&quot;0..*\&quot; Personel : personelleri tutar\n    Talep \&quot;0..*\&quot; --&gt; \&quot;0..1\&quot; Personel : atanır\n    Talep \&quot;1\&quot; *-- \&quot;0..*\&quot; CozumKaydi : çözüm kayıtları\n    CozumKaydi \&quot;0..*\&quot; --&gt; \&quot;1\&quot; Personel : çözümü yapan&quot;,&#xa;  &quot;config&quot;: null,&#xa;  &quot;version&quot;: &quot;12&quot;&#xa;}" id="RE5gkBffcTv4a-1Su0xT-1">
+          <mxCell connectable="0" parent="1" style="group;transparentBounds=1;editIcon=1;lockedGroup=0;groupPadding=10;" vertex="1">
+            <mxGeometry as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="&lt;b&gt;TalepYonetici&lt;/b&gt;" mermaidId="n:TalepYonetici" mermaidBaseStyle="swimlane;html=1;fontStyle=1;fontSize=16;align=center;verticalAlign=middle;horizontal=1;childLayout=stackLayout;startSize=45;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginTop=12;marginBottom=12;stackSpacing=0;swimlaneFillColor=#FDF4FF;whiteSpace=wrap;fillColor=#FDF4FF;strokeColor=#E879F9;fontColor=#28253D;fontFamily=Recursive;strokeWidth=2;shadow=1;shadowColor=#000000;shadowOffsetX=4;shadowOffsetY=4;shadowBlur=0;shadowOpacity=6;" mermaidBaseValue="&lt;b&gt;TalepYonetici&lt;/b&gt;" id="RE5gkBffcTv4a-1Su0xT-2">
+          <mxCell parent="RE5gkBffcTv4a-1Su0xT-1" style="swimlane;html=1;fontStyle=1;fontSize=14;align=center;verticalAlign=middle;horizontal=1;childLayout=stackLayout;startSize=45;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginTop=12;marginBottom=12;stackSpacing=0;swimlaneFillColor=#FDF4FF;whiteSpace=wrap;fillColor=#FDF4FF;strokeColor=#E879F9;fontColor=#28253D;fontFamily=Recursive;strokeWidth=2;shadow=1;shadowColor=#000000;shadowOffsetX=4;shadowOffsetY=4;shadowBlur=0;shadowOpacity=6;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;" vertex="1">
+            <mxGeometry height="345" width="431" x="64" y="30" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <mxCell id="RE5gkBffcTv4a-1Su0xT-3" parent="RE5gkBffcTv4a-1Su0xT-2" style="text;fontSize=14;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=12;spacingBottom=2;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontFamily=Recursive;fontColor=#28253D;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;" value="+List&lt;Talep&gt; Talepler" vertex="1">
+          <mxGeometry height="21" width="431" y="57" as="geometry" />
+        </mxCell>
+        <mxCell id="RE5gkBffcTv4a-1Su0xT-4" parent="RE5gkBffcTv4a-1Su0xT-2" style="text;fontSize=14;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=12;spacingBottom=2;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontFamily=Recursive;fontColor=#28253D;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;" value="+List&lt;Personel&gt; Personeller" vertex="1">
+          <mxGeometry height="21" width="431" y="78" as="geometry" />
+        </mxCell>
+        <mxCell id="RE5gkBffcTv4a-1Su0xT-5" parent="RE5gkBffcTv4a-1Su0xT-2" style="text;fontSize=14;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=12;spacingBottom=2;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontFamily=Recursive;fontColor=#28253D;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;" value="-int sonTalepNo" vertex="1">
+          <mxGeometry height="21" width="431" y="99" as="geometry" />
+        </mxCell>
+        <mxCell id="RE5gkBffcTv4a-1Su0xT-6" parent="RE5gkBffcTv4a-1Su0xT-2" style="line;strokeWidth=2;fillColor=none;spacingLeft=3;spacingRight=3;rotatable=0;points=[];strokeColor=inherit;" vertex="1">
+          <mxGeometry height="24" width="431" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="RE5gkBffcTv4a-1Su0xT-7" parent="RE5gkBffcTv4a-1Su0xT-2" style="text;fontSize=14;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=12;spacingBottom=2;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontFamily=Recursive;fontColor=#28253D;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;" value="+TalepOlustur(bildirenKisi, kategori, aciklama) void" vertex="1">
+          <mxGeometry height="21" width="431" y="144" as="geometry" />
+        </mxCell>
+        <mxCell id="RE5gkBffcTv4a-1Su0xT-8" parent="RE5gkBffcTv4a-1Su0xT-2" style="text;fontSize=14;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=12;spacingBottom=2;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontFamily=Recursive;fontColor=#28253D;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;" value="+TalepBul(talepNo) Talep" vertex="1">
+          <mxGeometry height="21" width="431" y="165" as="geometry" />
+        </mxCell>
+        <mxCell id="RE5gkBffcTv4a-1Su0xT-9" parent="RE5gkBffcTv4a-1Su0xT-2" style="text;fontSize=14;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=12;spacingBottom=2;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontFamily=Recursive;fontColor=#28253D;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;" value="+PersonelBul(personelNo) Personel" vertex="1">
+          <mxGeometry height="21" width="431" y="186" as="geometry" />
+        </mxCell>
+        <mxCell id="RE5gkBffcTv4a-1Su0xT-10" parent="RE5gkBffcTv4a-1Su0xT-2" style="text;fontSize=14;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=12;spacingBottom=2;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontFamily=Recursive;fontColor=#28253D;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;" value="+PersonelAta(talepNo, personelNo) bool" vertex="1">
+          <mxGeometry height="21" width="431" y="207" as="geometry" />
+        </mxCell>
+        <mxCell id="RE5gkBffcTv4a-1Su0xT-11" parent="RE5gkBffcTv4a-1Su0xT-2" style="text;fontSize=14;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=12;spacingBottom=2;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontFamily=Recursive;fontColor=#28253D;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;" value="+CozumKaydet(talepNo, aciklama) bool" vertex="1">
+          <mxGeometry height="21" width="431" y="228" as="geometry" />
+        </mxCell>
+        <mxCell id="RE5gkBffcTv4a-1Su0xT-12" parent="RE5gkBffcTv4a-1Su0xT-2" style="text;fontSize=14;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=12;spacingBottom=2;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontFamily=Recursive;fontColor=#28253D;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;" value="+TalepKapat(talepNo) bool" vertex="1">
+          <mxGeometry height="21" width="431" y="249" as="geometry" />
+        </mxCell>
+        <mxCell id="RE5gkBffcTv4a-1Su0xT-13" parent="RE5gkBffcTv4a-1Su0xT-2" style="text;fontSize=14;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=12;spacingBottom=2;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontFamily=Recursive;fontColor=#28253D;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;" value="+TalepPasifeAl(talepNo) bool" vertex="1">
+          <mxGeometry height="21" width="431" y="270" as="geometry" />
+        </mxCell>
+        <mxCell id="RE5gkBffcTv4a-1Su0xT-14" parent="RE5gkBffcTv4a-1Su0xT-2" style="text;fontSize=14;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=12;spacingBottom=2;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontFamily=Recursive;fontColor=#28253D;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;" value="+TalepleriListele() void" vertex="1">
+          <mxGeometry height="21" width="431" y="291" as="geometry" />
+        </mxCell>
+        <mxCell id="RE5gkBffcTv4a-1Su0xT-15" parent="RE5gkBffcTv4a-1Su0xT-2" style="text;fontSize=14;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=12;spacingBottom=2;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontFamily=Recursive;fontColor=#28253D;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;" value="+PersonelleriListele() void" vertex="1">
+          <mxGeometry height="21" width="431" y="312" as="geometry" />
+        </mxCell>
+        <UserObject label="&lt;b&gt;Talep&lt;/b&gt;" mermaidId="n:Talep" mermaidBaseStyle="swimlane;html=1;fontStyle=1;fontSize=16;align=center;verticalAlign=middle;horizontal=1;childLayout=stackLayout;startSize=45;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginTop=12;marginBottom=12;stackSpacing=0;swimlaneFillColor=#F0FDFA;whiteSpace=wrap;fillColor=#F0FDFA;strokeColor=#2DD4BF;fontColor=#28253D;fontFamily=Recursive;strokeWidth=2;shadow=1;shadowColor=#000000;shadowOffsetX=4;shadowOffsetY=4;shadowBlur=0;shadowOpacity=6;" mermaidBaseValue="&lt;b&gt;Talep&lt;/b&gt;" id="RE5gkBffcTv4a-1Su0xT-16">
+          <mxCell parent="RE5gkBffcTv4a-1Su0xT-1" style="swimlane;html=1;fontStyle=1;fontSize=14;align=center;verticalAlign=middle;horizontal=1;childLayout=stackLayout;startSize=45;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginTop=12;marginBottom=12;stackSpacing=0;swimlaneFillColor=#F0FDFA;whiteSpace=wrap;fillColor=#F0FDFA;strokeColor=#2DD4BF;fontColor=#28253D;fontFamily=Recursive;strokeWidth=2;shadow=1;shadowColor=#000000;shadowOffsetX=4;shadowOffsetY=4;shadowBlur=0;shadowOpacity=6;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;" vertex="1">
+            <mxGeometry height="345" width="287" x="30" y="476" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <mxCell id="RE5gkBffcTv4a-1Su0xT-17" parent="RE5gkBffcTv4a-1Su0xT-16" style="text;fontSize=14;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=12;spacingBottom=2;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontFamily=Recursive;fontColor=#28253D;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;" value="+int TalepNo" vertex="1">
+          <mxGeometry height="21" width="287" y="57" as="geometry" />
+        </mxCell>
+        <mxCell id="RE5gkBffcTv4a-1Su0xT-18" parent="RE5gkBffcTv4a-1Su0xT-16" style="text;fontSize=14;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=12;spacingBottom=2;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontFamily=Recursive;fontColor=#28253D;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;" value="+string BildirenKisi" vertex="1">
+          <mxGeometry height="21" width="287" y="78" as="geometry" />
+        </mxCell>
+        <mxCell id="RE5gkBffcTv4a-1Su0xT-19" parent="RE5gkBffcTv4a-1Su0xT-16" style="text;fontSize=14;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=12;spacingBottom=2;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontFamily=Recursive;fontColor=#28253D;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;" value="+string Kategori" vertex="1">
+          <mxGeometry height="21" width="287" y="99" as="geometry" />
+        </mxCell>
+        <mxCell id="RE5gkBffcTv4a-1Su0xT-20" parent="RE5gkBffcTv4a-1Su0xT-16" style="text;fontSize=14;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=12;spacingBottom=2;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontFamily=Recursive;fontColor=#28253D;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;" value="+string Aciklama" vertex="1">
+          <mxGeometry height="21" width="287" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="RE5gkBffcTv4a-1Su0xT-21" parent="RE5gkBffcTv4a-1Su0xT-16" style="text;fontSize=14;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=12;spacingBottom=2;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontFamily=Recursive;fontColor=#28253D;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;" value="+string Durum" vertex="1">
+          <mxGeometry height="21" width="287" y="141" as="geometry" />
+        </mxCell>
+        <mxCell id="RE5gkBffcTv4a-1Su0xT-22" parent="RE5gkBffcTv4a-1Su0xT-16" style="text;fontSize=14;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=12;spacingBottom=2;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontFamily=Recursive;fontColor=#28253D;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;" value="+Personel AtananPersonel" vertex="1">
+          <mxGeometry height="21" width="287" y="162" as="geometry" />
+        </mxCell>
+        <mxCell id="RE5gkBffcTv4a-1Su0xT-23" parent="RE5gkBffcTv4a-1Su0xT-16" style="text;fontSize=14;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=12;spacingBottom=2;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontFamily=Recursive;fontColor=#28253D;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;" value="+List&lt;CozumKaydi&gt; CozumKayitlari" vertex="1">
+          <mxGeometry height="21" width="287" y="183" as="geometry" />
+        </mxCell>
+        <mxCell id="RE5gkBffcTv4a-1Su0xT-24" parent="RE5gkBffcTv4a-1Su0xT-16" style="line;strokeWidth=2;fillColor=none;spacingLeft=3;spacingRight=3;rotatable=0;points=[];strokeColor=inherit;" vertex="1">
+          <mxGeometry height="24" width="287" y="204" as="geometry" />
+        </mxCell>
+        <mxCell id="RE5gkBffcTv4a-1Su0xT-25" parent="RE5gkBffcTv4a-1Su0xT-16" style="text;fontSize=14;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=12;spacingBottom=2;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontFamily=Recursive;fontColor=#28253D;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;" value="+PersonelAta(personel) bool" vertex="1">
+          <mxGeometry height="21" width="287" y="228" as="geometry" />
+        </mxCell>
+        <mxCell id="RE5gkBffcTv4a-1Su0xT-26" parent="RE5gkBffcTv4a-1Su0xT-16" style="text;fontSize=14;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=12;spacingBottom=2;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontFamily=Recursive;fontColor=#28253D;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;" value="+CozumEkle(cozum) bool" vertex="1">
+          <mxGeometry height="21" width="287" y="249" as="geometry" />
+        </mxCell>
+        <mxCell id="RE5gkBffcTv4a-1Su0xT-27" parent="RE5gkBffcTv4a-1Su0xT-16" style="text;fontSize=14;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=12;spacingBottom=2;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontFamily=Recursive;fontColor=#28253D;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;" value="+TalebiKapat() bool" vertex="1">
+          <mxGeometry height="21" width="287" y="270" as="geometry" />
+        </mxCell>
+        <mxCell id="RE5gkBffcTv4a-1Su0xT-28" parent="RE5gkBffcTv4a-1Su0xT-16" style="text;fontSize=14;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=12;spacingBottom=2;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontFamily=Recursive;fontColor=#28253D;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;" value="+PasifeAl() void" vertex="1">
+          <mxGeometry height="21" width="287" y="291" as="geometry" />
+        </mxCell>
+        <mxCell id="RE5gkBffcTv4a-1Su0xT-29" parent="RE5gkBffcTv4a-1Su0xT-16" style="text;fontSize=14;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=12;spacingBottom=2;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontFamily=Recursive;fontColor=#28253D;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;" value="+Yazdir() void" vertex="1">
+          <mxGeometry height="21" width="287" y="312" as="geometry" />
+        </mxCell>
+        <UserObject label="&lt;b&gt;Personel&lt;/b&gt;" mermaidId="n:Personel" mermaidBaseStyle="swimlane;html=1;fontStyle=1;fontSize=16;align=center;verticalAlign=middle;horizontal=1;childLayout=stackLayout;startSize=45;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginTop=12;marginBottom=12;stackSpacing=0;swimlaneFillColor=#FFF7ED;whiteSpace=wrap;fillColor=#FFF7ED;strokeColor=#FB923C;fontColor=#28253D;fontFamily=Recursive;strokeWidth=2;shadow=1;shadowColor=#000000;shadowOffsetX=4;shadowOffsetY=4;shadowBlur=0;shadowOpacity=6;" mermaidBaseValue="&lt;b&gt;Personel&lt;/b&gt;" id="RE5gkBffcTv4a-1Su0xT-30">
+          <mxCell parent="RE5gkBffcTv4a-1Su0xT-1" style="swimlane;html=1;fontStyle=1;fontSize=14;align=center;verticalAlign=middle;horizontal=1;childLayout=stackLayout;startSize=45;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginTop=12;marginBottom=12;stackSpacing=0;swimlaneFillColor=#FFF7ED;whiteSpace=wrap;fillColor=#FFF7ED;strokeColor=#FB923C;fontColor=#28253D;fontFamily=Recursive;strokeWidth=2;shadow=1;shadowColor=#000000;shadowOffsetX=4;shadowOffsetY=4;shadowBlur=0;shadowOpacity=6;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;" vertex="1">
+            <mxGeometry height="177" width="173" x="191" y="1179" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <mxCell id="RE5gkBffcTv4a-1Su0xT-31" parent="RE5gkBffcTv4a-1Su0xT-30" style="text;fontSize=14;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=12;spacingBottom=2;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontFamily=Recursive;fontColor=#28253D;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;" value="+int PersonelNo" vertex="1">
+          <mxGeometry height="21" width="173" y="57" as="geometry" />
+        </mxCell>
+        <mxCell id="RE5gkBffcTv4a-1Su0xT-32" parent="RE5gkBffcTv4a-1Su0xT-30" style="text;fontSize=14;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=12;spacingBottom=2;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontFamily=Recursive;fontColor=#28253D;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;" value="+string AdSoyad" vertex="1">
+          <mxGeometry height="21" width="173" y="78" as="geometry" />
+        </mxCell>
+        <mxCell id="RE5gkBffcTv4a-1Su0xT-33" parent="RE5gkBffcTv4a-1Su0xT-30" style="text;fontSize=14;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=12;spacingBottom=2;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontFamily=Recursive;fontColor=#28253D;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;" value="+string Uzmanlik" vertex="1">
+          <mxGeometry height="21" width="173" y="99" as="geometry" />
+        </mxCell>
+        <mxCell id="RE5gkBffcTv4a-1Su0xT-34" parent="RE5gkBffcTv4a-1Su0xT-30" style="line;strokeWidth=2;fillColor=none;spacingLeft=3;spacingRight=3;rotatable=0;points=[];strokeColor=inherit;" vertex="1">
+          <mxGeometry height="24" width="173" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="RE5gkBffcTv4a-1Su0xT-35" parent="RE5gkBffcTv4a-1Su0xT-30" style="text;fontSize=14;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=12;spacingBottom=2;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontFamily=Recursive;fontColor=#28253D;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;" value="+Yazdir() void" vertex="1">
+          <mxGeometry height="21" width="173" y="144" as="geometry" />
+        </mxCell>
+        <UserObject label="&lt;b&gt;CozumKaydi&lt;/b&gt;" mermaidId="n:CozumKaydi" mermaidBaseStyle="swimlane;html=1;fontStyle=1;fontSize=16;align=center;verticalAlign=middle;horizontal=1;childLayout=stackLayout;startSize=45;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginTop=12;marginBottom=12;stackSpacing=0;swimlaneFillColor=#ECFEFF;whiteSpace=wrap;fillColor=#ECFEFF;strokeColor=#22D3EE;fontColor=#28253D;fontFamily=Recursive;strokeWidth=2;shadow=1;shadowColor=#000000;shadowOffsetX=4;shadowOffsetY=4;shadowBlur=0;shadowOpacity=6;" mermaidBaseValue="&lt;b&gt;CozumKaydi&lt;/b&gt;" id="RE5gkBffcTv4a-1Su0xT-36">
+          <mxCell parent="RE5gkBffcTv4a-1Su0xT-1" style="swimlane;html=1;fontStyle=1;fontSize=14;align=center;verticalAlign=middle;horizontal=1;childLayout=stackLayout;startSize=45;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginTop=12;marginBottom=12;stackSpacing=0;swimlaneFillColor=#ECFEFF;whiteSpace=wrap;fillColor=#ECFEFF;strokeColor=#22D3EE;fontColor=#28253D;fontFamily=Recursive;strokeWidth=2;shadow=1;shadowColor=#000000;shadowOffsetX=4;shadowOffsetY=4;shadowBlur=0;shadowOpacity=6;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;" vertex="1">
+            <mxGeometry height="156" width="293" x="131" y="922" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <mxCell id="RE5gkBffcTv4a-1Su0xT-37" parent="RE5gkBffcTv4a-1Su0xT-36" style="text;fontSize=14;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=12;spacingBottom=2;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontFamily=Recursive;fontColor=#28253D;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;" value="+string Aciklama" vertex="1">
+          <mxGeometry height="21" width="293" y="57" as="geometry" />
+        </mxCell>
+        <mxCell id="RE5gkBffcTv4a-1Su0xT-38" parent="RE5gkBffcTv4a-1Su0xT-36" style="text;fontSize=14;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=12;spacingBottom=2;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontFamily=Recursive;fontColor=#28253D;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;" value="+Personel CozumuYapanPersonel" vertex="1">
+          <mxGeometry height="21" width="293" y="78" as="geometry" />
+        </mxCell>
+        <mxCell id="RE5gkBffcTv4a-1Su0xT-39" parent="RE5gkBffcTv4a-1Su0xT-36" style="line;strokeWidth=2;fillColor=none;spacingLeft=3;spacingRight=3;rotatable=0;points=[];strokeColor=inherit;" vertex="1">
+          <mxGeometry height="24" width="293" y="99" as="geometry" />
+        </mxCell>
+        <mxCell id="RE5gkBffcTv4a-1Su0xT-40" parent="RE5gkBffcTv4a-1Su0xT-36" style="text;fontSize=14;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=12;spacingBottom=2;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontFamily=Recursive;fontColor=#28253D;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;" value="+Yazdir() void" vertex="1">
+          <mxGeometry height="21" width="293" y="123" as="geometry" />
+        </mxCell>
+        <UserObject label="talepleri yönetir" mermaidId="e:TalepYonetici-&gt;Talep#0" mermaidBaseStyle="edgeStyle=orthogonalEdgeStyle;rounded=1;curved=0;startArrow=none;endArrow=classic;endSize=9;jumpStyle=arc;jumpSize=12;strokeColor=#000000;html=1;fontSize=16;labelBackgroundColor=#ffffff;fontFamily=Recursive;fontColor=#28253D;exitX=0.34;exitY=1;entryX=0.5;entryY=0;strokeWidth=2;" mermaidBaseValue="talepleri yönetir" id="RE5gkBffcTv4a-1Su0xT-41">
+          <mxCell edge="1" parent="RE5gkBffcTv4a-1Su0xT-1" source="RE5gkBffcTv4a-1Su0xT-2" style="edgeStyle=orthogonalEdgeStyle;rounded=1;curved=0;startArrow=none;endArrow=classic;endSize=9;jumpStyle=arc;jumpSize=12;strokeColor=#000000;html=1;fontSize=14;labelBackgroundColor=#ffffff;fontFamily=Recursive;fontColor=#28253D;exitX=0.34;exitY=1;entryX=0.5;entryY=0;strokeWidth=2;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;" target="RE5gkBffcTv4a-1Su0xT-16">
+            <mxGeometry relative="1" as="geometry">
+              <Array as="points">
+                <mxPoint x="211" y="395" />
+                <mxPoint x="174" y="395" />
+              </Array>
+            </mxGeometry>
+          </mxCell>
+        </UserObject>
+        <mxCell id="RE5gkBffcTv4a-1Su0xT-42" parent="RE5gkBffcTv4a-1Su0xT-41" style="edgeLabel;resizable=0;labelBackgroundColor=none;fontSize=11;spacing=8;align=right;verticalAlign=top;fontFamily=Recursive;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;" value="1" vertex="1">
+          <mxGeometry relative="1" x="-1" as="geometry" />
+        </mxCell>
+        <mxCell id="RE5gkBffcTv4a-1Su0xT-43" parent="RE5gkBffcTv4a-1Su0xT-41" style="edgeLabel;resizable=0;labelBackgroundColor=none;fontSize=11;spacing=8;align=left;verticalAlign=bottom;fontFamily=Recursive;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;" value="0..*" vertex="1">
+          <mxGeometry relative="1" x="1" as="geometry" />
+        </mxCell>
+        <UserObject label="personelleri tutar" mermaidId="e:TalepYonetici-&gt;Personel#0" mermaidBaseStyle="edgeStyle=orthogonalEdgeStyle;rounded=1;curved=0;startArrow=none;endArrow=classic;endSize=9;jumpStyle=arc;jumpSize=12;strokeColor=#000000;html=1;fontSize=16;labelBackgroundColor=#ffffff;fontFamily=Recursive;fontColor=#28253D;exitX=0.66;exitY=1;entryX=0.72;entryY=0;strokeWidth=2;" mermaidBaseValue="personelleri tutar" id="RE5gkBffcTv4a-1Su0xT-44">
+          <mxCell edge="1" parent="RE5gkBffcTv4a-1Su0xT-1" source="RE5gkBffcTv4a-1Su0xT-2" style="edgeStyle=orthogonalEdgeStyle;rounded=1;curved=0;startArrow=none;endArrow=classic;endSize=9;jumpStyle=arc;jumpSize=12;strokeColor=#000000;html=1;fontSize=14;labelBackgroundColor=#ffffff;fontFamily=Recursive;fontColor=#28253D;exitX=0.66;exitY=1;entryX=0.72;entryY=0;strokeWidth=2;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;" target="RE5gkBffcTv4a-1Su0xT-30">
+            <mxGeometry relative="1" as="geometry">
+              <Array as="points">
+                <mxPoint x="347" y="395" />
+                <mxPoint x="444" y="395" />
+                <mxPoint x="444" y="426" />
+                <mxPoint x="444" y="649" />
+                <mxPoint x="444" y="1000" />
+                <mxPoint x="444" y="1129" />
+                <mxPoint x="444" y="1159" />
+                <mxPoint x="316" y="1159" />
+              </Array>
+            </mxGeometry>
+          </mxCell>
+        </UserObject>
+        <mxCell id="RE5gkBffcTv4a-1Su0xT-45" parent="RE5gkBffcTv4a-1Su0xT-44" style="edgeLabel;resizable=0;labelBackgroundColor=none;fontSize=11;spacing=8;align=right;verticalAlign=top;fontFamily=Recursive;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;" value="1" vertex="1">
+          <mxGeometry relative="1" x="-1" as="geometry" />
+        </mxCell>
+        <mxCell id="RE5gkBffcTv4a-1Su0xT-46" parent="RE5gkBffcTv4a-1Su0xT-44" style="edgeLabel;resizable=0;labelBackgroundColor=none;fontSize=11;spacing=8;align=left;verticalAlign=bottom;fontFamily=Recursive;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;" value="0..*" vertex="1">
+          <mxGeometry relative="1" x="1" as="geometry" />
+        </mxCell>
+        <UserObject label="atanır" mermaidId="e:Talep-&gt;Personel#0" mermaidBaseStyle="edgeStyle=orthogonalEdgeStyle;rounded=1;curved=0;startArrow=none;endArrow=classic;endSize=9;jumpStyle=arc;jumpSize=12;strokeColor=#000000;html=1;fontSize=16;labelBackgroundColor=#ffffff;fontFamily=Recursive;fontColor=#28253D;exitX=0.34;exitY=1;entryX=0.28;entryY=0;strokeWidth=2;" mermaidBaseValue="atanır" id="RE5gkBffcTv4a-1Su0xT-47">
+          <mxCell edge="1" parent="RE5gkBffcTv4a-1Su0xT-1" source="RE5gkBffcTv4a-1Su0xT-16" style="edgeStyle=orthogonalEdgeStyle;rounded=1;curved=0;startArrow=none;endArrow=classic;endSize=9;jumpStyle=arc;jumpSize=12;strokeColor=#000000;html=1;fontSize=14;labelBackgroundColor=#ffffff;fontFamily=Recursive;fontColor=#28253D;exitX=0.34;exitY=1;entryX=0.28;entryY=0;strokeWidth=2;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;" target="RE5gkBffcTv4a-1Su0xT-30">
+            <mxGeometry relative="1" as="geometry">
+              <Array as="points">
+                <mxPoint x="129" y="841" />
+                <mxPoint x="70" y="841" />
+                <mxPoint x="70" y="872" />
+                <mxPoint x="70" y="1129" />
+                <mxPoint x="70" y="1159" />
+                <mxPoint x="239" y="1159" />
+              </Array>
+            </mxGeometry>
+          </mxCell>
+        </UserObject>
+        <mxCell id="RE5gkBffcTv4a-1Su0xT-48" parent="RE5gkBffcTv4a-1Su0xT-47" style="edgeLabel;resizable=0;labelBackgroundColor=none;fontSize=11;spacing=8;align=right;verticalAlign=top;fontFamily=Recursive;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;" value="0..*" vertex="1">
+          <mxGeometry relative="1" x="-1" as="geometry" />
+        </mxCell>
+        <mxCell id="RE5gkBffcTv4a-1Su0xT-49" parent="RE5gkBffcTv4a-1Su0xT-47" style="edgeLabel;resizable=0;labelBackgroundColor=none;fontSize=11;spacing=8;align=left;verticalAlign=bottom;fontFamily=Recursive;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;" value="0..1" vertex="1">
+          <mxGeometry relative="1" x="1" as="geometry" />
+        </mxCell>
+        <UserObject label="çözüm kayıtları" mermaidId="e:Talep-&gt;CozumKaydi#0" mermaidBaseStyle="edgeStyle=orthogonalEdgeStyle;rounded=1;curved=0;startArrow=mermaidDiamond;startSize=15;startFill=1;endArrow=none;jumpStyle=arc;jumpSize=12;strokeColor=#000000;html=1;fontSize=16;labelBackgroundColor=#ffffff;fontFamily=Recursive;fontColor=#28253D;exitX=0.66;exitY=1;entryX=0.5;entryY=0;strokeWidth=2;sourcePerimeterSpacing=3;" mermaidBaseValue="çözüm kayıtları" id="RE5gkBffcTv4a-1Su0xT-50">
+          <mxCell edge="1" parent="RE5gkBffcTv4a-1Su0xT-1" source="RE5gkBffcTv4a-1Su0xT-16" style="edgeStyle=orthogonalEdgeStyle;rounded=1;curved=0;startArrow=mermaidDiamond;startSize=15;startFill=1;endArrow=none;jumpStyle=arc;jumpSize=12;strokeColor=#000000;html=1;fontSize=14;labelBackgroundColor=#ffffff;fontFamily=Recursive;fontColor=#28253D;exitX=0.66;exitY=1;entryX=0.5;entryY=0;strokeWidth=2;sourcePerimeterSpacing=3;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;" target="RE5gkBffcTv4a-1Su0xT-36">
+            <mxGeometry relative="1" as="geometry">
+              <Array as="points">
+                <mxPoint x="218" y="841" />
+                <mxPoint x="278" y="841" />
+              </Array>
+            </mxGeometry>
+          </mxCell>
+        </UserObject>
+        <mxCell id="RE5gkBffcTv4a-1Su0xT-51" parent="RE5gkBffcTv4a-1Su0xT-50" style="edgeLabel;resizable=0;labelBackgroundColor=none;fontSize=11;spacing=8;align=right;verticalAlign=top;fontFamily=Recursive;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;" value="1" vertex="1">
+          <mxGeometry relative="1" x="-1" as="geometry" />
+        </mxCell>
+        <mxCell id="RE5gkBffcTv4a-1Su0xT-52" parent="RE5gkBffcTv4a-1Su0xT-50" style="edgeLabel;resizable=0;labelBackgroundColor=none;fontSize=11;spacing=8;align=left;verticalAlign=bottom;fontFamily=Recursive;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;" value="0..*" vertex="1">
+          <mxGeometry relative="1" x="1" as="geometry" />
+        </mxCell>
+        <UserObject label="çözümü yapan" mermaidId="e:CozumKaydi-&gt;Personel#0" mermaidBaseStyle="edgeStyle=orthogonalEdgeStyle;rounded=1;curved=0;startArrow=none;endArrow=classic;endSize=9;jumpStyle=arc;jumpSize=12;strokeColor=#000000;html=1;fontSize=16;labelBackgroundColor=#ffffff;fontFamily=Recursive;fontColor=#28253D;exitX=0.5;exitY=1;entryX=0.5;entryY=0;strokeWidth=2;" mermaidBaseValue="çözümü yapan" id="RE5gkBffcTv4a-1Su0xT-53">
+          <mxCell edge="1" parent="RE5gkBffcTv4a-1Su0xT-1" source="RE5gkBffcTv4a-1Su0xT-36" style="edgeStyle=orthogonalEdgeStyle;rounded=1;curved=0;startArrow=none;endArrow=classic;endSize=9;jumpStyle=arc;jumpSize=12;strokeColor=#000000;html=1;fontSize=14;labelBackgroundColor=#ffffff;fontFamily=Recursive;fontColor=#28253D;exitX=0.5;exitY=1;entryX=0.5;entryY=0;strokeWidth=2;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;" target="RE5gkBffcTv4a-1Su0xT-30">
+            <mxGeometry relative="1" as="geometry">
+              <Array as="points" />
+            </mxGeometry>
+          </mxCell>
+        </UserObject>
+        <mxCell id="RE5gkBffcTv4a-1Su0xT-54" parent="RE5gkBffcTv4a-1Su0xT-53" style="edgeLabel;resizable=0;labelBackgroundColor=none;fontSize=11;spacing=8;align=right;verticalAlign=top;fontFamily=Recursive;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;" value="0..*" vertex="1">
+          <mxGeometry relative="1" x="-1" as="geometry" />
+        </mxCell>
+        <mxCell id="RE5gkBffcTv4a-1Su0xT-55" parent="RE5gkBffcTv4a-1Su0xT-53" style="edgeLabel;resizable=0;labelBackgroundColor=none;fontSize=11;spacing=8;align=left;verticalAlign=bottom;fontFamily=Recursive;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;" value="1" vertex="1">
+          <mxGeometry relative="1" x="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
