@@ -1,0 +1,54 @@
+-- Teknik Destek Talep Takip Sistemi
+-- Veritabanı kurulum dosyası
+
+CREATE TABLE IF NOT EXISTS td_personeller (
+    PersonelNo INT AUTO_INCREMENT PRIMARY KEY,
+    AdSoyad VARCHAR(100) NOT NULL,
+    UzmanlikAlani VARCHAR(100) NOT NULL
+);
+
+CREATE TABLE IF NOT EXISTS td_talepler (
+    TalepNo INT AUTO_INCREMENT PRIMARY KEY,
+    AdSoyad VARCHAR(100) NOT NULL,
+    UrunKategorisi VARCHAR(100) NOT NULL,
+    Aciklama TEXT NOT NULL,
+    Durum VARCHAR(30) NOT NULL DEFAULT 'Açık',
+    PersonelNo INT NULL,
+    FOREIGN KEY (PersonelNo)
+        REFERENCES td_personeller(PersonelNo)
+);
+
+CREATE TABLE IF NOT EXISTS td_cozum_kayitlari (
+    CozumNo INT AUTO_INCREMENT PRIMARY KEY,
+    TalepNo INT NOT NULL UNIQUE,
+    CozumAciklamasi TEXT NOT NULL,
+    FOREIGN KEY (TalepNo)
+        REFERENCES td_talepler(TalepNo)
+        ON DELETE CASCADE
+);
+
+-- Teknik personel kayıtları
+
+INSERT INTO td_personeller (AdSoyad, UzmanlikAlani)
+SELECT 'Ahmet Yılmaz', 'Bilgisayar' FROM DUAL
+WHERE NOT EXISTS (SELECT 1 FROM td_personeller WHERE AdSoyad = 'Ahmet Yılmaz');
+
+INSERT INTO td_personeller (AdSoyad, UzmanlikAlani)
+SELECT 'Ayşe Demir', 'İnternet ve Ağ' FROM DUAL
+WHERE NOT EXISTS (SELECT 1 FROM td_personeller WHERE AdSoyad = 'Ayşe Demir');
+
+INSERT INTO td_personeller (AdSoyad, UzmanlikAlani)
+SELECT 'Mehmet Kaya', 'Yazılım' FROM DUAL
+WHERE NOT EXISTS (SELECT 1 FROM td_personeller WHERE AdSoyad = 'Mehmet Kaya');
+
+INSERT INTO td_personeller (AdSoyad, UzmanlikAlani)
+SELECT 'Zeynep Çelik', 'Hesap ve Güvenlik' FROM DUAL
+WHERE NOT EXISTS (SELECT 1 FROM td_personeller WHERE AdSoyad = 'Zeynep Çelik');
+
+INSERT INTO td_personeller (AdSoyad, UzmanlikAlani)
+SELECT 'Can Arslan', 'Yazıcı ve Çevre Birimleri' FROM DUAL
+WHERE NOT EXISTS (SELECT 1 FROM td_personeller WHERE AdSoyad = 'Can Arslan');
+
+INSERT INTO td_personeller (AdSoyad, UzmanlikAlani)
+SELECT 'Deniz Aydın', 'Diğer' FROM DUAL
+WHERE NOT EXISTS (SELECT 1 FROM td_personeller WHERE AdSoyad = 'Deniz Aydın');
